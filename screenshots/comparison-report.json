@@ -1,0 +1,113 @@
+{
+  "generatedAt": "2026-12-26T00:56:08.786512Z",
+  "reference": "public/media/helix-reference.mp4 (720x540, 60fps, 7.95s, 477 frames)",
+  "method": "Headless Chrome via Playwright, 1440x1080 viewport (exact 2x of the 720x540 reference), reducedMotion=reduce, captured after npm run build. Frames compared after Lanczos upscale to 1440x1080; pixel metrics on 8-bit BGR mean absolute error across the full frame.",
+  "sections": {
+    "hero": {
+      "referenceFrame": "frame 0 (t=0.00s)",
+      "mae": 4.13,
+      "pctPixelsOver35": 1.4,
+      "leftHalfMae": 5.56,
+      "rightHalfMae": 2.12,
+      "copyOffsetsPx": {
+        "h1LinesTop": [
+          691,
+          733,
+          776
+        ],
+        "h1LinesTopRef": [
+          692,
+          733,
+          776
+        ],
+        "ledeLinesTop": [
+          839,
+          864
+        ],
+        "ledeLinesTopRef": [
+          840,
+          865
+        ],
+        "linkTop": 922,
+        "linkTopRef": 920
+      },
+      "screenshots": [
+        "screenshots/desktop-1080-hero.png",
+        "screenshots/desktop-hero.png",
+        "screenshots/compare-hero.jpg"
+      ]
+    },
+    "change": {
+      "referenceFrame": "frame 150 (t=2.50s)",
+      "mae": 9.98,
+      "pctPixelsOver35": 5.4,
+      "leftHalfMae": 6.74,
+      "rightHalfMae": 14.53,
+      "copyOffsetsPx": {
+        "h2LinesTop": [
+          756,
+          805
+        ],
+        "h2LinesTopRef": [
+          756,
+          806
+        ],
+        "ledeLinesTop": [
+          870,
+          897
+        ],
+        "ledeLinesTopRef": [
+          870,
+          897
+        ],
+        "linkTop": 952,
+        "linkTopRef": 950
+      },
+      "screenshots": [
+        "screenshots/desktop-1080-change.png",
+        "screenshots/desktop-change.png",
+        "screenshots/compare-change.jpg"
+      ]
+    },
+    "ancestry": {
+      "referenceFrame": "frame 300 (t=5.00s)",
+      "mae": 10.99,
+      "pctPixelsOver35": 6.1,
+      "leftHalfMae": 5.77,
+      "rightHalfMae": 18.29,
+      "copyOffsetsPx": {
+        "h2LinesTop": [
+          316,
+          363,
+          411
+        ],
+        "h2LinesTopRef": [
+          315,
+          368,
+          412
+        ],
+        "ledeLinesTop": [
+          477,
+          504
+        ],
+        "ledeLinesTopRef": [
+          477,
+          504
+        ],
+        "linkTop": 557,
+        "linkTopRef": 557
+      },
+      "screenshots": [
+        "screenshots/desktop-1080-ancestry.png",
+        "screenshots/desktop-ancestry.png",
+        "screenshots/compare-ancestry.jpg"
+      ]
+    }
+  },
+  "knownGaps": [
+    "Reference is a moving 3D clip; the rebuild uses clean still plates extracted from the matching frames plus subtle sway/breathe motion, so motion-between-frames is not reproduced.",
+    "Reference copy animates in line by line, so some reference glyph boxes (e.g. ancestry h2 line pitch, faded edges) differ by 1-5px from the settled static layout.",
+    "Plates were upscaled from 720x540 to 1440x1080, so fine helix detail is slightly softer than native 1440p footage.",
+    "Manrope is the closest open font match; glyph shapes and widths differ by ~1-4% from the reference typeface."
+  ]
+}

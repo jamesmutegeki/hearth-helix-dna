@@ -1,0 +1,1986 @@
+{
+  "generatedAt": "2026-12-26T05:44:13.391Z",
+  "url": "http://127.0.0.1:4173/",
+  "viewports": [
+    {
+      "name": "desktop",
+      "context": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "deviceScaleFactor": 1
+      },
+      "pageHeight": 6821,
+      "basics": {
+        "lang": "en",
+        "title": "Hearth & Helix | What your DNA says about you",
+        "h1": "Find out what your DNA says about you and your family.",
+        "h1Count": 1,
+        "h1Font": "\"Manrope Variable\", Manrope, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "h1Size": 32.13,
+        "screenReaderOnlyTitle": false,
+        "sectionIds": [
+          "top",
+          "change",
+          "ancestry",
+          "report",
+          "privacy",
+          "kit",
+          "faq",
+          "waitlist"
+        ],
+        "duplicates": [],
+        "brokenAnchors": [],
+        "fonts": {
+          "status": "loaded",
+          "bodyStack": "\"Manrope Variable\", Manrope, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+          "h1Stack": "\"Manrope Variable\", Manrope, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+          "loadedFaces": [
+            "Manrope Variable|normal|200 800",
+            "Manrope Variable|normal|200 800"
+          ],
+          "anySerifInUse": 0
+        },
+        "theme": {
+          "bodyBg": "rgb(4, 11, 23)",
+          "bodyBgImage": "radial-gradient(130% 92% at 50% 6%, rgb(7, 42, 82) 0%, rgb(5, 28, 57) 34%, rgb(2, 12, 27) 78%)",
+          "bodyColor": "rgb(242, 247, 253)",
+          "cyan": "#5bd6ff",
+          "gold": "#ffb347"
+        },
+        "canvases": [
+          {
+            "variant": "scene",
+            "found": true,
+            "painted": 3261,
+            "cyan": 3009,
+            "gold": 111,
+            "signature": 322882075,
+            "mean": [
+              228,
+              447,
+              729
+            ],
+            "cssWidth": 1440,
+            "cssHeight": 900,
+            "bitmapWidth": 1440,
+            "bitmapHeight": 900,
+            "motion": "animated",
+            "ready": "true",
+            "fallback": ""
+          }
+        ],
+        "stageLayer": {
+          "position": "fixed",
+          "zIndex": "0",
+          "pointerEvents": "none",
+          "top": 0,
+          "left": 0,
+          "width": 1440,
+          "height": 900,
+          "viewportWidth": 1440,
+          "viewportHeight": 900,
+          "canvasCount": 1,
+          "canvasParentIsLayer": true,
+          "veil": true,
+          "gradient": "radial-gradient(130% 92% at 50% 6%, rgb(7, 42, 82) 0%, rgb(2, 12, 27) 34%, rgb(5, 28, 57) 76%)",
+          "stackedBackgrounds": 0
+        },
+        "watch": {
+          "present": true,
+          "text": "Watch video",
+          "label": "",
+          "hasPopup": "dialog",
+          "height": 105
+        },
+        "orderNow": {
+          "href": "#kit",
+          "text": "Order now"
+        },
+        "learnMore": {
+          "href": "#report",
+          "text": "Learn more"
+        },
+        "questionHeading": "What part of the world do your ancestors come from?",
+        "modal": {
+          "hidden": true,
+          "videoSrc": "/media/helix-reference.mp4",
+          "controls": true,
+          "autoplay": false,
+          "muted": true,
+          "poster": "/media/helix-reference-poster.jpg"
+        },
+        "awaitVideoModal": false,
+        "disclaimers": 11,
+        "hasSkippedMarkup": false
+      },
+      "layout": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "height": 6821,
+        "reveals": 8,
+        "unrevealedNodes": [],
+        "unrevealed": 0,
+        "offenders": [],
+        "headerScrolled": true
+      },
+      "stageFrames": [
+        {
+          "fraction": 0,
+          "scrollY": 0,
+          "progress": 0,
+          "viewportWidth": 1440,
+          "viewportHeight": 900,
+          "scrollWidth": 1440,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 3175,
+            "cyan": 2913,
+            "gold": 106,
+            "signature": 1458657087
+          },
+          "copy": {
+            "hero": {
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "top": 570,
+              "left": 102,
+              "right": 374,
+              "bottom": 795
+            },
+            "change": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 40)",
+              "top": 1561,
+              "left": 963,
+              "right": 1395,
+              "bottom": 1761
+            },
+            "ancestry": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 64, 0)",
+              "top": 2054,
+              "left": 1016,
+              "right": 1419,
+              "bottom": 2291
+            }
+          }
+        },
+        {
+          "fraction": 0.13,
+          "scrollY": 234,
+          "progress": 0.13,
+          "viewportWidth": 1440,
+          "viewportHeight": 900,
+          "scrollWidth": 1440,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 3127,
+            "cyan": 2858,
+            "gold": 98,
+            "signature": 2830044810
+          },
+          "copy": {
+            "hero": {
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "top": 336,
+              "left": 102,
+              "right": 374,
+              "bottom": 561
+            },
+            "change": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 40)",
+              "top": 1327,
+              "left": 963,
+              "right": 1395,
+              "bottom": 1527
+            },
+            "ancestry": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 64, 0)",
+              "top": 1820,
+              "left": 1016,
+              "right": 1419,
+              "bottom": 2057
+            }
+          }
+        },
+        {
+          "fraction": 0.25,
+          "scrollY": 450,
+          "progress": 0.25,
+          "viewportWidth": 1440,
+          "viewportHeight": 900,
+          "scrollWidth": 1440,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 3152,
+            "cyan": 2911,
+            "gold": 114,
+            "signature": 559396930
+          },
+          "copy": {
+            "hero": {
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "top": 120,
+              "left": 102,
+              "right": 374,
+              "bottom": 345
+            },
+            "change": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 40)",
+              "top": 1111,
+              "left": 963,
+              "right": 1395,
+              "bottom": 1311
+            },
+            "ancestry": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 64, 0)",
+              "top": 1604,
+              "left": 1016,
+              "right": 1419,
+              "bottom": 1841
+            }
+          }
+        },
+        {
+          "fraction": 0.38,
+          "scrollY": 684,
+          "progress": 0.38,
+          "viewportWidth": 1440,
+          "viewportHeight": 900,
+          "scrollWidth": 1440,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 3549,
+            "cyan": 3179,
+            "gold": 158,
+            "signature": 553310967
+          },
+          "copy": {
+            "hero": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -56)",
+              "top": -170,
+              "left": 102,
+              "right": 374,
+              "bottom": 55
+            },
+            "change": {
+              "opacity": 0.963,
+              "transform": "matrix(1, 0, 0, 1, 0, 1.4815)",
+              "top": 839,
+              "left": 963,
+              "right": 1395,
+              "bottom": 1038
+            },
+            "ancestry": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 64, 0)",
+              "top": 1370,
+              "left": 1016,
+              "right": 1419,
+              "bottom": 1607
+            }
+          }
+        },
+        {
+          "fraction": 0.5,
+          "scrollY": 900,
+          "progress": 0.5,
+          "viewportWidth": 1440,
+          "viewportHeight": 900,
+          "scrollWidth": 1440,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 4339,
+            "cyan": 3979,
+            "gold": 185,
+            "signature": 130536584
+          },
+          "copy": {
+            "hero": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -56)",
+              "top": -386,
+              "left": 102,
+              "right": 374,
+              "bottom": -161
+            },
+            "change": {
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "top": 621,
+              "left": 963,
+              "right": 1395,
+              "bottom": 821
+            },
+            "ancestry": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 64, 0)",
+              "top": 1154,
+              "left": 1016,
+              "right": 1419,
+              "bottom": 1391
+            }
+          }
+        },
+        {
+          "fraction": 0.56,
+          "scrollY": 1008,
+          "progress": 0.56,
+          "viewportWidth": 1440,
+          "viewportHeight": 900,
+          "scrollWidth": 1440,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 4517,
+            "cyan": 4077,
+            "gold": 203,
+            "signature": 3337551926
+          },
+          "copy": {
+            "hero": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -56)",
+              "top": -494,
+              "left": 102,
+              "right": 374,
+              "bottom": -269
+            },
+            "change": {
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "top": 513,
+              "left": 963,
+              "right": 1395,
+              "bottom": 713
+            },
+            "ancestry": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 64, 0)",
+              "top": 1046,
+              "left": 1016,
+              "right": 1419,
+              "bottom": 1283
+            }
+          }
+        },
+        {
+          "fraction": 0.63,
+          "scrollY": 1134,
+          "progress": 0.63,
+          "viewportWidth": 1440,
+          "viewportHeight": 900,
+          "scrollWidth": 1440,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 4828,
+            "cyan": 4457,
+            "gold": 216,
+            "signature": 3298799218
+          },
+          "copy": {
+            "hero": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -56)",
+              "top": -620,
+              "left": 102,
+              "right": 374,
+              "bottom": -395
+            },
+            "change": {
+              "opacity": 0.395,
+              "transform": "matrix(1, 0, 0, 1, 0, -26.6173)",
+              "top": 361,
+              "left": 963,
+              "right": 1395,
+              "bottom": 560
+            },
+            "ancestry": {
+              "opacity": 0.176,
+              "transform": "matrix(1, 0, 0, 1, 52.7344, 0)",
+              "top": 920,
+              "left": 1005,
+              "right": 1408,
+              "bottom": 1157
+            }
+          }
+        },
+        {
+          "fraction": 0.75,
+          "scrollY": 1350,
+          "progress": 0.75,
+          "viewportWidth": 1440,
+          "viewportHeight": 900,
+          "scrollWidth": 1440,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 6549,
+            "cyan": 6041,
+            "gold": 274,
+            "signature": 2044408907
+          },
+          "copy": {
+            "hero": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -56)",
+              "top": -836,
+              "left": 102,
+              "right": 374,
+              "bottom": -611
+            },
+            "change": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -44)",
+              "top": 127,
+              "left": 963,
+              "right": 1395,
+              "bottom": 327
+            },
+            "ancestry": {
+              "opacity": 0.993,
+              "transform": "matrix(1, 0, 0, 1, 0.4219, 0)",
+              "top": 704,
+              "left": 952,
+              "right": 1355,
+              "bottom": 941
+            }
+          }
+        },
+        {
+          "fraction": 0.85,
+          "scrollY": 1530,
+          "progress": 0.85,
+          "viewportWidth": 1440,
+          "viewportHeight": 900,
+          "scrollWidth": 1440,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 7975,
+            "cyan": 7418,
+            "gold": 265,
+            "signature": 117559463
+          },
+          "copy": {
+            "hero": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -56)",
+              "top": -1016,
+              "left": 102,
+              "right": 374,
+              "bottom": -791
+            },
+            "change": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -44)",
+              "top": -53,
+              "left": 963,
+              "right": 1395,
+              "bottom": 147
+            },
+            "ancestry": {
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "top": 524,
+              "left": 952,
+              "right": 1355,
+              "bottom": 761
+            }
+          }
+        },
+        {
+          "fraction": 0.93,
+          "scrollY": 1674,
+          "progress": 0.93,
+          "viewportWidth": 1440,
+          "viewportHeight": 900,
+          "scrollWidth": 1440,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 8169,
+            "cyan": 7604,
+            "gold": 284,
+            "signature": 2203477014
+          },
+          "copy": {
+            "hero": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -56)",
+              "top": -1160,
+              "left": 102,
+              "right": 374,
+              "bottom": -935
+            },
+            "change": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -44)",
+              "top": -197,
+              "left": 963,
+              "right": 1395,
+              "bottom": 3
+            },
+            "ancestry": {
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "top": 380,
+              "left": 952,
+              "right": 1355,
+              "bottom": 617
+            }
+          }
+        },
+        {
+          "fraction": 1,
+          "scrollY": 1800,
+          "progress": 1,
+          "viewportWidth": 1440,
+          "viewportHeight": 900,
+          "scrollWidth": 1440,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 8301,
+            "cyan": 7730,
+            "gold": 281,
+            "signature": 1854548427
+          },
+          "copy": {
+            "hero": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -56)",
+              "top": -1286,
+              "left": 102,
+              "right": 374,
+              "bottom": -1061
+            },
+            "change": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -44)",
+              "top": -323,
+              "left": 963,
+              "right": 1395,
+              "bottom": -123
+            },
+            "ancestry": {
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "top": 254,
+              "left": 952,
+              "right": 1355,
+              "bottom": 491
+            }
+          }
+        }
+      ],
+      "axe": [
+        {
+          "label": "default",
+          "passes": 31,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "nodes": 87
+            }
+          ],
+          "violations": []
+        },
+        {
+          "label": "video-modal-open",
+          "passes": 22,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "nodes": 4
+            },
+            {
+              "id": "video-caption",
+              "nodes": 1
+            }
+          ],
+          "violations": []
+        },
+        {
+          "label": "report-traits",
+          "passes": 31,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "nodes": 78
+            }
+          ],
+          "violations": []
+        },
+        {
+          "label": "menu-open",
+          "passes": 18,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "nodes": 14
+            }
+          ],
+          "violations": []
+        }
+      ],
+      "checks": [
+        {
+          "name": "Document language is English",
+          "pass": true,
+          "detail": "en"
+        },
+        {
+          "name": "Exactly one visible H1 with the hero promise",
+          "pass": true,
+          "detail": "Find out what your DNA says about you and your family."
+        },
+        {
+          "name": "No duplicate element IDs",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Every in-page anchor resolves",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "All seven page sections are rendered",
+          "pass": true,
+          "detail": "top, change, ancestry, report, privacy, kit, faq, waitlist"
+        },
+        {
+          "name": "Manrope is the only family and is loaded",
+          "pass": true,
+          "detail": "{\"status\":\"loaded\",\"bodyStack\":\"\\\"Manrope Variable\\\", Manrope, ui-sans-serif, system-ui, -apple-system, \\\"Segoe UI\\\", sans-serif\",\"h1Stack\":\"\\\"Manrope Variable\\\", Manrope, ui-sans-serif, system-ui, -apple-system, \\\"Segoe UI\\\", sans-serif\",\"loadedFaces\":[\"Manrope Variable|normal|200 800\",\"Manrope Variable|normal|200 800\"],\"anySerifInUse\":0}"
+        },
+        {
+          "name": "Theme is midnight navy with cyan and gold tokens",
+          "pass": true,
+          "detail": "{\"bodyBg\":\"rgb(4, 11, 23)\",\"bodyBgImage\":\"radial-gradient(130% 92% at 50% 6%, rgb(7, 42, 82) 0%, rgb(5, 28, 57) 34%, rgb(2, 12, 27) 78%)\",\"bodyColor\":\"rgb(242, 247, 253)\",\"cyan\":\"#5bd6ff\",\"gold\":\"#ffb347\"}"
+        },
+        {
+          "name": "One fixed helix layer covers the viewport with a single canvas",
+          "pass": true,
+          "detail": "{\"position\":\"fixed\",\"zIndex\":\"0\",\"pointerEvents\":\"none\",\"top\":0,\"left\":0,\"width\":1440,\"height\":900,\"viewportWidth\":1440,\"viewportHeight\":900,\"canvasCount\":1,\"canvasParentIsLayer\":true,\"veil\":true,\"gradient\":\"radial-gradient(130% 92% at 50% 6%, rgb(7, 42, 82) 0%, rgb(2, 12, 27) 34%, rgb(5, 28, 57) 76%)\",\"stackedBackgrounds\":0}"
+        },
+        {
+          "name": "Helix scene canvas is sized, ready, animated and painted with cyan and gold",
+          "pass": true,
+          "detail": "{\"variant\":\"scene\",\"found\":true,\"painted\":3261,\"cyan\":3009,\"gold\":111,\"signature\":322882075,\"mean\":[228,447,729],\"cssWidth\":1440,\"cssHeight\":900,\"bitmapWidth\":1440,\"bitmapHeight\":900,\"motion\":\"animated\",\"ready\":\"true\",\"fallback\":\"\"}"
+        },
+        {
+          "name": "Watch video control is a labelled round play affordance",
+          "pass": true,
+          "detail": "{\"present\":true,\"text\":\"Watch video\",\"label\":\"\",\"hasPopup\":\"dialog\",\"height\":105}"
+        },
+        {
+          "name": "Order now link points to the kit section",
+          "pass": true,
+          "detail": "{\"href\":\"#kit\",\"text\":\"Order now\"}"
+        },
+        {
+          "name": "Ancestry section asks the question and links Learn more to the report",
+          "pass": true,
+          "detail": "{\"heading\":\"What part of the world do your ancestors come from?\",\"learnMore\":{\"href\":\"#report\",\"text\":\"Learn more\"}}"
+        },
+        {
+          "name": "Video modal starts hidden with the reference clip configured without autoplay",
+          "pass": true,
+          "detail": "{\"hidden\":true,\"videoSrc\":\"/media/helix-reference.mp4\",\"controls\":true,\"autoplay\":false,\"muted\":true,\"poster\":\"/media/helix-reference-poster.jpg\"}"
+        },
+        {
+          "name": "Waitlist form has no submission target",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Sample / illustrative disclaimers are present",
+          "pass": true,
+          "detail": "found 11"
+        },
+        {
+          "name": "No leftover starter or fake-endorsement copy",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "No horizontal overflow",
+          "pass": true,
+          "detail": "{\"scrollWidth\":1440,\"viewport\":1440,\"offenders\":[]}"
+        },
+        {
+          "name": "All scroll-reveal elements become visible",
+          "pass": true,
+          "detail": "8/8 revealed"
+        },
+        {
+          "name": "Header gains its scrolled glass state",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Stage scroll maps 0-100% onto one continuous hero → change → ancestry run",
+          "pass": true,
+          "detail": "[[0,0,1440],[0.13,0.13,1440],[0.25,0.25,1440],[0.38,0.38,1440],[0.5,0.5,1440],[0.56,0.56,1440],[0.63,0.63,1440],[0.75,0.75,1440],[0.85,0.85,1440],[0.93,0.93,1440],[1,1,1440]]"
+        },
+        {
+          "name": "One canvas is resampled across the whole stage and every frame is painted",
+          "pass": true,
+          "detail": "[[0,3175,2913,106,1458657087],[0.13,3127,2858,98,2830044810],[0.25,3152,2911,114,559396930],[0.38,3549,3179,158,553310967],[0.5,4339,3979,185,130536584],[0.56,4517,4077,203,3337551926],[0.63,4828,4457,216,3298799218],[0.75,6549,6041,274,2044408907],[0.85,7975,7418,265,117559463],[0.93,8169,7604,284,2203477014],[1,8301,7730,281,1854548427]]"
+        },
+        {
+          "name": "The helix visibly moves and zooms between 0%, 50% and 100%",
+          "pass": true,
+          "detail": "[[3175,2913,106,1458657087],[4339,3979,185,130536584],[8301,7730,281,1854548427]]"
+        },
+        {
+          "name": "Copy cross-fades: hero at 0-25%, change at 50%, ancestry at 75-100%",
+          "pass": true,
+          "detail": "[[0,1,0,0],[0.13,1,0,0],[0.25,1,0,0],[0.38,0,0.963,0],[0.5,0,1,0],[0.56,0,1,0],[0.63,0,0.395,0.176],[0.75,0,0,0.993],[0.85,0,0,1],[0.93,0,0,1],[1,0,0,1]]"
+        },
+        {
+          "name": "Visible stage copy stays unclipped: inside the viewport at rest poses and never off-screen sideways",
+          "pass": true,
+          "detail": "[[0,[[\"hero\",1,102,374,570,795],[\"change\",0,963,1395,1561,1761],[\"ancestry\",0,1016,1419,2054,2291]]],[0.13,[[\"hero\",1,102,374,336,561],[\"change\",0,963,1395,1327,1527],[\"ancestry\",0,1016,1419,1820,2057]]],[0.25,[[\"hero\",1,102,374,120,345],[\"change\",0,963,1395,1111,1311],[\"ancestry\",0,1016,1419,1604,1841]]],[0.38,[[\"hero\",0,102,374,-170,55],[\"change\",0.963,963,1395,839,1038],[\"ancestry\",0,1016,1419,1370,1607]]],[0.5,[[\"hero\",0,102,374,-386,-161],[\"change\",1,963,1395,621,821],[\"ancestry\",0,1016,1419,1154,1391]]],[0.56,[[\"hero\",0,102,374,-494,-269],[\"change\",1,963,1395,513,713],[\"ancestry\",0,1016,1419,1046,1283]]],[0.63,[[\"hero\",0,102,374,-620,-395],[\"change\",0.395,963,1395,361,560],[\"ancestry\",0.176,1005,1408,920,1157]]],[0.75,[[\"hero\",0,102,374,-836,-611],[\"change\",0,963,1395,127,327],[\"ancestry\",0.993,952,1355,704,941]]],[0.85,[[\"hero\",0,102,374,-1016,-791],[\"change\",0,963,1395,-53,147],[\"ancestry\",1,952,1355,524,761]]],[0.93,[[\"hero\",0,102,374,-1160,-935],[\"change\",0,963,1395,-197,3],[\"ancestry\",1,952,1355,380,617]]],[1,[[\"hero\",0,102,374,-1286,-1061],[\"change\",0,963,1395,-323,-123],[\"ancestry\",1,952,1355,254,491]]]]"
+        },
+        {
+          "name": "Order now scrolls to the kit section",
+          "pass": true,
+          "detail": "{\"scrollY\":4518,\"kitTop\":75,\"hash\":\"#kit\"}"
+        },
+        {
+          "name": "Learn more scrolls to the sample report",
+          "pass": true,
+          "detail": "{\"scrollY\":2625,\"reportTop\":75,\"hash\":\"#report\"}"
+        },
+        {
+          "name": "Watch video opens an accessible modal and locks the page",
+          "pass": true,
+          "detail": "{\"hidden\":false,\"htmlOpen\":true,\"mainInert\":true,\"focusInside\":true,\"activeLabel\":\"DIV\",\"dialogInViewport\":true}"
+        },
+        {
+          "name": "Reference video metadata loads in the modal",
+          "pass": true,
+          "detail": "{\"src\":\"http://127.0.0.1:4173/media/helix-reference.mp4\",\"readyState\":4,\"paused\":false,\"currentTime\":0.62,\"duration\":7.95,\"videoWidth\":720,\"videoHeight\":540,\"muted\":true,\"controls\":true}"
+        },
+        {
+          "name": "Reference video plays after pressing Watch video",
+          "pass": true,
+          "detail": "{\"src\":\"http://127.0.0.1:4173/media/helix-reference.mp4\",\"readyState\":4,\"paused\":false,\"currentTime\":0.62,\"duration\":7.95,\"videoWidth\":720,\"videoHeight\":540,\"muted\":true,\"controls\":true}"
+        },
+        {
+          "name": "Escape closes the video modal, pauses playback and returns focus",
+          "pass": true,
+          "detail": "{\"hidden\":true,\"htmlOpen\":false,\"mainInert\":false,\"videoPaused\":true,\"focusOnTrigger\":true}"
+        },
+        {
+          "name": "Close button dismisses the video modal",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Clicking the backdrop dismisses the video modal",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Report tab click shows Traits and hides Ancestry",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Relatives tab shows fictional sample matches only",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "ArrowRight wraps from Relatives to Ancestry",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "ArrowRight moves to the Traits panel",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "End key moves to the Relatives panel",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Home key returns to the Ancestry panel",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "ArrowLeft moves back to the Relatives panel",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Privacy preview starts with matching and download on, research off",
+          "pass": true,
+          "detail": "Preview settings: relative matching on · raw data download on · research use off."
+        },
+        {
+          "name": "Research switch updates the summary",
+          "pass": true,
+          "detail": "Preview settings: relative matching on · raw data download on · research use on."
+        },
+        {
+          "name": "Matching and download switches can be turned off",
+          "pass": true,
+          "detail": "Preview settings: relative matching off · raw data download off · research use on."
+        },
+        {
+          "name": "FAQ items open and close",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Invalid waitlist email is rejected accessibly",
+          "pass": true,
+          "detail": "{\"invalid\":\"true\",\"status\":\"Enter an email address like you@example.com. Nothing was sent.\",\"state\":\"error\"}"
+        },
+        {
+          "name": "Valid waitlist email gets an honest no-op confirmation",
+          "pass": true,
+          "detail": "{\"invalid\":null,\"status\":\"Preview only: nothing was sent and no email was stored.\",\"state\":\"success\",\"resources\":10}"
+        },
+        {
+          "name": "Waitlist submit makes no network requests",
+          "pass": true,
+          "detail": "requests 11 -> 11, resources 10 -> 10"
+        },
+        {
+          "name": "Menu starts closed with its toggle visible",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Menu overlay opens, locks the page and focuses the close control",
+          "pass": true,
+          "detail": "{\"hidden\":false,\"expanded\":\"true\",\"display\":\"flex\",\"opacity\":1,\"htmlOpen\":true,\"mainInert\":true,\"focusOnClose\":true,\"links\":[\"#report\",\"#privacy\",\"#kit\",\"#faq\",\"#waitlist\"]}"
+        },
+        {
+          "name": "Escape closes the menu and restores focus to its toggle",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Menu closes after choosing a link and navigates to that section",
+          "pass": true,
+          "detail": "{\"expanded\":\"false\",\"hidden\":true,\"htmlOpen\":false,\"hash\":\"#faq\",\"scrollY\":5369,\"faqTop\":75}"
+        },
+        {
+          "name": "No browser console errors",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "No uncaught page errors",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "No failed network requests",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "No third-party requests",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "No axe WCAG A/AA violations",
+          "pass": true,
+          "detail": ""
+        }
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "abortedMediaRequests": [
+        "GET http://127.0.0.1:4173/media/helix-reference.mp4"
+      ],
+      "externalRequests": []
+    },
+    {
+      "name": "mobile",
+      "context": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "deviceScaleFactor": 1,
+        "isMobile": true,
+        "hasTouch": true
+      },
+      "pageHeight": 8189,
+      "basics": {
+        "lang": "en",
+        "title": "Hearth & Helix | What your DNA says about you",
+        "h1": "Find out what your DNA says about you and your family.",
+        "h1Count": 1,
+        "h1Font": "\"Manrope Variable\", Manrope, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "h1Size": 32.76,
+        "screenReaderOnlyTitle": false,
+        "sectionIds": [
+          "top",
+          "change",
+          "ancestry",
+          "report",
+          "privacy",
+          "kit",
+          "faq",
+          "waitlist"
+        ],
+        "duplicates": [],
+        "brokenAnchors": [],
+        "fonts": {
+          "status": "loaded",
+          "bodyStack": "\"Manrope Variable\", Manrope, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+          "h1Stack": "\"Manrope Variable\", Manrope, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+          "loadedFaces": [
+            "Manrope Variable|normal|200 800",
+            "Manrope Variable|normal|200 800"
+          ],
+          "anySerifInUse": 0
+        },
+        "theme": {
+          "bodyBg": "rgb(4, 11, 23)",
+          "bodyBgImage": "radial-gradient(130% 92% at 50% 6%, rgb(7, 42, 82) 0%, rgb(5, 28, 57) 34%, rgb(2, 12, 27) 78%)",
+          "bodyColor": "rgb(242, 247, 253)",
+          "cyan": "#5bd6ff",
+          "gold": "#ffb347"
+        },
+        "canvases": [
+          {
+            "variant": "scene",
+            "found": true,
+            "painted": 5819,
+            "cyan": 5294,
+            "gold": 225,
+            "signature": 2624246767,
+            "mean": [
+              423,
+              794,
+              1290
+            ],
+            "cssWidth": 390,
+            "cssHeight": 844,
+            "bitmapWidth": 390,
+            "bitmapHeight": 844,
+            "motion": "animated",
+            "ready": "true",
+            "fallback": ""
+          }
+        ],
+        "stageLayer": {
+          "position": "fixed",
+          "zIndex": "0",
+          "pointerEvents": "none",
+          "top": 0,
+          "left": 0,
+          "width": 390,
+          "height": 844,
+          "viewportWidth": 390,
+          "viewportHeight": 844,
+          "canvasCount": 1,
+          "canvasParentIsLayer": true,
+          "veil": true,
+          "gradient": "radial-gradient(130% 92% at 50% 6%, rgb(7, 42, 82) 0%, rgb(2, 12, 27) 34%, rgb(5, 28, 57) 76%)",
+          "stackedBackgrounds": 0
+        },
+        "watch": {
+          "present": true,
+          "text": "Watch video",
+          "label": "",
+          "hasPopup": "dialog",
+          "height": 76
+        },
+        "orderNow": {
+          "href": "#kit",
+          "text": "Order now"
+        },
+        "learnMore": {
+          "href": "#report",
+          "text": "Learn more"
+        },
+        "questionHeading": "What part of the world do your ancestors come from?",
+        "modal": {
+          "hidden": true,
+          "videoSrc": "/media/helix-reference.mp4",
+          "controls": true,
+          "autoplay": false,
+          "muted": true,
+          "poster": "/media/helix-reference-poster.jpg"
+        },
+        "awaitVideoModal": false,
+        "disclaimers": 11,
+        "hasSkippedMarkup": false
+      },
+      "layout": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "bodyScrollWidth": 390,
+        "height": 8189,
+        "reveals": 8,
+        "unrevealedNodes": [],
+        "unrevealed": 0,
+        "offenders": [],
+        "headerScrolled": true
+      },
+      "stageFrames": [
+        {
+          "fraction": 0,
+          "scrollY": 0,
+          "progress": 0,
+          "viewportWidth": 390,
+          "viewportHeight": 844,
+          "scrollWidth": 390,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 5891,
+            "cyan": 5335,
+            "gold": 239,
+            "signature": 3181328027
+          },
+          "copy": {
+            "hero": {
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "top": 558,
+              "left": 24,
+              "right": 366,
+              "bottom": 781
+            },
+            "change": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 40)",
+              "top": 1074,
+              "left": 0,
+              "right": 390,
+              "bottom": 1728
+            },
+            "ancestry": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 20, 0)",
+              "top": 2242,
+              "left": 44,
+              "right": 386,
+              "bottom": 2464
+            }
+          }
+        },
+        {
+          "fraction": 0.13,
+          "scrollY": 219,
+          "progress": 0.13,
+          "viewportWidth": 390,
+          "viewportHeight": 844,
+          "scrollWidth": 390,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 6522,
+            "cyan": 5908,
+            "gold": 287,
+            "signature": 3307679421
+          },
+          "copy": {
+            "hero": {
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "top": 339,
+              "left": 24,
+              "right": 366,
+              "bottom": 562
+            },
+            "change": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 40)",
+              "top": 855,
+              "left": 0,
+              "right": 390,
+              "bottom": 1509
+            },
+            "ancestry": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 20, 0)",
+              "top": 2023,
+              "left": 44,
+              "right": 386,
+              "bottom": 2245
+            }
+          }
+        },
+        {
+          "fraction": 0.25,
+          "scrollY": 422,
+          "progress": 0.25,
+          "viewportWidth": 390,
+          "viewportHeight": 844,
+          "scrollWidth": 390,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 7115,
+            "cyan": 6523,
+            "gold": 260,
+            "signature": 3076489002
+          },
+          "copy": {
+            "hero": {
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "top": 136,
+              "left": 24,
+              "right": 366,
+              "bottom": 359
+            },
+            "change": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, 40)",
+              "top": 652,
+              "left": 0,
+              "right": 390,
+              "bottom": 1306
+            },
+            "ancestry": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 20, 0)",
+              "top": 1820,
+              "left": 44,
+              "right": 386,
+              "bottom": 2042
+            }
+          }
+        },
+        {
+          "fraction": 0.38,
+          "scrollY": 641,
+          "progress": 0.38,
+          "viewportWidth": 390,
+          "viewportHeight": 844,
+          "scrollWidth": 390,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 8915,
+            "cyan": 8103,
+            "gold": 349,
+            "signature": 2557649487
+          },
+          "copy": {
+            "hero": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -56)",
+              "top": -139,
+              "left": 24,
+              "right": 366,
+              "bottom": 84
+            },
+            "change": {
+              "opacity": 0.962,
+              "transform": "matrix(1, 0, 0, 1, 0, 1.5107)",
+              "top": 395,
+              "left": 0,
+              "right": 390,
+              "bottom": 1049
+            },
+            "ancestry": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 20, 0)",
+              "top": 1601,
+              "left": 44,
+              "right": 386,
+              "bottom": 1823
+            }
+          }
+        },
+        {
+          "fraction": 0.5,
+          "scrollY": 844,
+          "progress": 0.5,
+          "viewportWidth": 390,
+          "viewportHeight": 844,
+          "scrollWidth": 390,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 9973,
+            "cyan": 9007,
+            "gold": 437,
+            "signature": 4038475679
+          },
+          "copy": {
+            "hero": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -56)",
+              "top": -342,
+              "left": 24,
+              "right": 366,
+              "bottom": -119
+            },
+            "change": {
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "top": 190,
+              "left": 0,
+              "right": 390,
+              "bottom": 844
+            },
+            "ancestry": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 20, 0)",
+              "top": 1398,
+              "left": 44,
+              "right": 386,
+              "bottom": 1620
+            }
+          }
+        },
+        {
+          "fraction": 0.56,
+          "scrollY": 945,
+          "progress": 0.56,
+          "viewportWidth": 390,
+          "viewportHeight": 844,
+          "scrollWidth": 390,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 9364,
+            "cyan": 8518,
+            "gold": 370,
+            "signature": 2204410207
+          },
+          "copy": {
+            "hero": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -56)",
+              "top": -443,
+              "left": 24,
+              "right": 366,
+              "bottom": -220
+            },
+            "change": {
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "top": 89,
+              "left": 0,
+              "right": 390,
+              "bottom": 743
+            },
+            "ancestry": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 20, 0)",
+              "top": 1297,
+              "left": 44,
+              "right": 386,
+              "bottom": 1519
+            }
+          }
+        },
+        {
+          "fraction": 0.63,
+          "scrollY": 1063,
+          "progress": 0.63,
+          "viewportWidth": 390,
+          "viewportHeight": 844,
+          "scrollWidth": 390,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 9207,
+            "cyan": 8388,
+            "gold": 334,
+            "signature": 3676243108
+          },
+          "copy": {
+            "hero": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -56)",
+              "top": -561,
+              "left": 24,
+              "right": 366,
+              "bottom": -338
+            },
+            "change": {
+              "opacity": 0.4,
+              "transform": "matrix(1, 0, 0, 1, 0, -26.4192)",
+              "top": -55,
+              "left": 0,
+              "right": 390,
+              "bottom": 599
+            },
+            "ancestry": {
+              "opacity": 0.172,
+              "transform": "matrix(1, 0, 0, 1, 16.5657, 0)",
+              "top": 1179,
+              "left": 41,
+              "right": 383,
+              "bottom": 1401
+            }
+          }
+        },
+        {
+          "fraction": 0.75,
+          "scrollY": 1266,
+          "progress": 0.75,
+          "viewportWidth": 390,
+          "viewportHeight": 844,
+          "scrollWidth": 390,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 9222,
+            "cyan": 8436,
+            "gold": 301,
+            "signature": 4240971627
+          },
+          "copy": {
+            "hero": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -56)",
+              "top": -764,
+              "left": 24,
+              "right": 366,
+              "bottom": -541
+            },
+            "change": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -44)",
+              "top": -276,
+              "left": 0,
+              "right": 390,
+              "bottom": 378
+            },
+            "ancestry": {
+              "opacity": 0.993,
+              "transform": "matrix(1, 0, 0, 1, 0.1318, 0)",
+              "top": 976,
+              "left": 24,
+              "right": 366,
+              "bottom": 1198
+            }
+          }
+        },
+        {
+          "fraction": 0.85,
+          "scrollY": 1435,
+          "progress": 0.85,
+          "viewportWidth": 390,
+          "viewportHeight": 844,
+          "scrollWidth": 390,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 10144,
+            "cyan": 9621,
+            "gold": 163,
+            "signature": 1404653091
+          },
+          "copy": {
+            "hero": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -56)",
+              "top": -933,
+              "left": 24,
+              "right": 366,
+              "bottom": -710
+            },
+            "change": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -44)",
+              "top": -445,
+              "left": 0,
+              "right": 390,
+              "bottom": 209
+            },
+            "ancestry": {
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "top": 807,
+              "left": 24,
+              "right": 366,
+              "bottom": 1029
+            }
+          }
+        },
+        {
+          "fraction": 0.93,
+          "scrollY": 1570,
+          "progress": 0.93,
+          "viewportWidth": 390,
+          "viewportHeight": 844,
+          "scrollWidth": 390,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 10420,
+            "cyan": 9830,
+            "gold": 170,
+            "signature": 812880512
+          },
+          "copy": {
+            "hero": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -56)",
+              "top": -1068,
+              "left": 24,
+              "right": 366,
+              "bottom": -845
+            },
+            "change": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -44)",
+              "top": -580,
+              "left": 0,
+              "right": 390,
+              "bottom": 74
+            },
+            "ancestry": {
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "top": 672,
+              "left": 24,
+              "right": 366,
+              "bottom": 894
+            }
+          }
+        },
+        {
+          "fraction": 1,
+          "scrollY": 1688,
+          "progress": 1,
+          "viewportWidth": 390,
+          "viewportHeight": 844,
+          "scrollWidth": 390,
+          "canvasCount": 1,
+          "canvas": {
+            "ready": "true",
+            "motion": "animated",
+            "painted": 10727,
+            "cyan": 10203,
+            "gold": 115,
+            "signature": 3402025822
+          },
+          "copy": {
+            "hero": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -56)",
+              "top": -1186,
+              "left": 24,
+              "right": 366,
+              "bottom": -963
+            },
+            "change": {
+              "opacity": 0,
+              "transform": "matrix(1, 0, 0, 1, 0, -44)",
+              "top": -698,
+              "left": 0,
+              "right": 390,
+              "bottom": -44
+            },
+            "ancestry": {
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "top": 554,
+              "left": 24,
+              "right": 366,
+              "bottom": 776
+            }
+          }
+        }
+      ],
+      "axe": [
+        {
+          "label": "default",
+          "passes": 31,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "nodes": 87
+            }
+          ],
+          "violations": []
+        },
+        {
+          "label": "video-modal-open",
+          "passes": 22,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "nodes": 4
+            },
+            {
+              "id": "video-caption",
+              "nodes": 1
+            }
+          ],
+          "violations": []
+        },
+        {
+          "label": "report-traits",
+          "passes": 31,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "nodes": 78
+            }
+          ],
+          "violations": []
+        },
+        {
+          "label": "menu-open",
+          "passes": 18,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "nodes": 14
+            }
+          ],
+          "violations": []
+        }
+      ],
+      "checks": [
+        {
+          "name": "Document language is English",
+          "pass": true,
+          "detail": "en"
+        },
+        {
+          "name": "Exactly one visible H1 with the hero promise",
+          "pass": true,
+          "detail": "Find out what your DNA says about you and your family."
+        },
+        {
+          "name": "No duplicate element IDs",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Every in-page anchor resolves",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "All seven page sections are rendered",
+          "pass": true,
+          "detail": "top, change, ancestry, report, privacy, kit, faq, waitlist"
+        },
+        {
+          "name": "Manrope is the only family and is loaded",
+          "pass": true,
+          "detail": "{\"status\":\"loaded\",\"bodyStack\":\"\\\"Manrope Variable\\\", Manrope, ui-sans-serif, system-ui, -apple-system, \\\"Segoe UI\\\", sans-serif\",\"h1Stack\":\"\\\"Manrope Variable\\\", Manrope, ui-sans-serif, system-ui, -apple-system, \\\"Segoe UI\\\", sans-serif\",\"loadedFaces\":[\"Manrope Variable|normal|200 800\",\"Manrope Variable|normal|200 800\"],\"anySerifInUse\":0}"
+        },
+        {
+          "name": "Theme is midnight navy with cyan and gold tokens",
+          "pass": true,
+          "detail": "{\"bodyBg\":\"rgb(4, 11, 23)\",\"bodyBgImage\":\"radial-gradient(130% 92% at 50% 6%, rgb(7, 42, 82) 0%, rgb(5, 28, 57) 34%, rgb(2, 12, 27) 78%)\",\"bodyColor\":\"rgb(242, 247, 253)\",\"cyan\":\"#5bd6ff\",\"gold\":\"#ffb347\"}"
+        },
+        {
+          "name": "One fixed helix layer covers the viewport with a single canvas",
+          "pass": true,
+          "detail": "{\"position\":\"fixed\",\"zIndex\":\"0\",\"pointerEvents\":\"none\",\"top\":0,\"left\":0,\"width\":390,\"height\":844,\"viewportWidth\":390,\"viewportHeight\":844,\"canvasCount\":1,\"canvasParentIsLayer\":true,\"veil\":true,\"gradient\":\"radial-gradient(130% 92% at 50% 6%, rgb(7, 42, 82) 0%, rgb(2, 12, 27) 34%, rgb(5, 28, 57) 76%)\",\"stackedBackgrounds\":0}"
+        },
+        {
+          "name": "Helix scene canvas is sized, ready, animated and painted with cyan and gold",
+          "pass": true,
+          "detail": "{\"variant\":\"scene\",\"found\":true,\"painted\":5819,\"cyan\":5294,\"gold\":225,\"signature\":2624246767,\"mean\":[423,794,1290],\"cssWidth\":390,\"cssHeight\":844,\"bitmapWidth\":390,\"bitmapHeight\":844,\"motion\":\"animated\",\"ready\":\"true\",\"fallback\":\"\"}"
+        },
+        {
+          "name": "Watch video control is a labelled round play affordance",
+          "pass": true,
+          "detail": "{\"present\":true,\"text\":\"Watch video\",\"label\":\"\",\"hasPopup\":\"dialog\",\"height\":76}"
+        },
+        {
+          "name": "Order now link points to the kit section",
+          "pass": true,
+          "detail": "{\"href\":\"#kit\",\"text\":\"Order now\"}"
+        },
+        {
+          "name": "Ancestry section asks the question and links Learn more to the report",
+          "pass": true,
+          "detail": "{\"heading\":\"What part of the world do your ancestors come from?\",\"learnMore\":{\"href\":\"#report\",\"text\":\"Learn more\"}}"
+        },
+        {
+          "name": "Video modal starts hidden with the reference clip configured without autoplay",
+          "pass": true,
+          "detail": "{\"hidden\":true,\"videoSrc\":\"/media/helix-reference.mp4\",\"controls\":true,\"autoplay\":false,\"muted\":true,\"poster\":\"/media/helix-reference-poster.jpg\"}"
+        },
+        {
+          "name": "Waitlist form has no submission target",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Sample / illustrative disclaimers are present",
+          "pass": true,
+          "detail": "found 11"
+        },
+        {
+          "name": "No leftover starter or fake-endorsement copy",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "No horizontal overflow",
+          "pass": true,
+          "detail": "{\"scrollWidth\":390,\"viewport\":390,\"offenders\":[]}"
+        },
+        {
+          "name": "All scroll-reveal elements become visible",
+          "pass": true,
+          "detail": "8/8 revealed"
+        },
+        {
+          "name": "Header gains its scrolled glass state",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Stage scroll maps 0-100% onto one continuous hero → change → ancestry run",
+          "pass": true,
+          "detail": "[[0,0,390],[0.13,0.13,390],[0.25,0.25,390],[0.38,0.38,390],[0.5,0.5,390],[0.56,0.56,390],[0.63,0.63,390],[0.75,0.75,390],[0.85,0.85,390],[0.93,0.93,390],[1,1,390]]"
+        },
+        {
+          "name": "One canvas is resampled across the whole stage and every frame is painted",
+          "pass": true,
+          "detail": "[[0,5891,5335,239,3181328027],[0.13,6522,5908,287,3307679421],[0.25,7115,6523,260,3076489002],[0.38,8915,8103,349,2557649487],[0.5,9973,9007,437,4038475679],[0.56,9364,8518,370,2204410207],[0.63,9207,8388,334,3676243108],[0.75,9222,8436,301,4240971627],[0.85,10144,9621,163,1404653091],[0.93,10420,9830,170,812880512],[1,10727,10203,115,3402025822]]"
+        },
+        {
+          "name": "The helix visibly moves and zooms between 0%, 50% and 100%",
+          "pass": true,
+          "detail": "[[5891,5335,239,3181328027],[9973,9007,437,4038475679],[10727,10203,115,3402025822]]"
+        },
+        {
+          "name": "Copy cross-fades: hero at 0-25%, change at 50%, ancestry at 75-100%",
+          "pass": true,
+          "detail": "[[0,1,0,0],[0.13,1,0,0],[0.25,1,0,0],[0.38,0,0.962,0],[0.5,0,1,0],[0.56,0,1,0],[0.63,0,0.4,0.172],[0.75,0,0,0.993],[0.85,0,0,1],[0.93,0,0,1],[1,0,0,1]]"
+        },
+        {
+          "name": "Visible stage copy stays unclipped: inside the viewport at rest poses and never off-screen sideways",
+          "pass": true,
+          "detail": "[[0,[[\"hero\",1,24,366,558,781],[\"change\",0,0,390,1074,1728],[\"ancestry\",0,44,386,2242,2464]]],[0.13,[[\"hero\",1,24,366,339,562],[\"change\",0,0,390,855,1509],[\"ancestry\",0,44,386,2023,2245]]],[0.25,[[\"hero\",1,24,366,136,359],[\"change\",0,0,390,652,1306],[\"ancestry\",0,44,386,1820,2042]]],[0.38,[[\"hero\",0,24,366,-139,84],[\"change\",0.962,0,390,395,1049],[\"ancestry\",0,44,386,1601,1823]]],[0.5,[[\"hero\",0,24,366,-342,-119],[\"change\",1,0,390,190,844],[\"ancestry\",0,44,386,1398,1620]]],[0.56,[[\"hero\",0,24,366,-443,-220],[\"change\",1,0,390,89,743],[\"ancestry\",0,44,386,1297,1519]]],[0.63,[[\"hero\",0,24,366,-561,-338],[\"change\",0.4,0,390,-55,599],[\"ancestry\",0.172,41,383,1179,1401]]],[0.75,[[\"hero\",0,24,366,-764,-541],[\"change\",0,0,390,-276,378],[\"ancestry\",0.993,24,366,976,1198]]],[0.85,[[\"hero\",0,24,366,-933,-710],[\"change\",0,0,390,-445,209],[\"ancestry\",1,24,366,807,1029]]],[0.93,[[\"hero\",0,24,366,-1068,-845],[\"change\",0,0,390,-580,74],[\"ancestry\",1,24,366,672,894]]],[1,[[\"hero\",0,24,366,-1186,-963],[\"change\",0,0,390,-698,-44],[\"ancestry\",1,24,366,554,776]]]]"
+        },
+        {
+          "name": "Order now scrolls to the kit section",
+          "pass": true,
+          "detail": "{\"scrollY\":5025,\"kitTop\":63,\"hash\":\"#kit\"}"
+        },
+        {
+          "name": "Learn more scrolls to the sample report",
+          "pass": true,
+          "detail": "{\"scrollY\":2469,\"reportTop\":63,\"hash\":\"#report\"}"
+        },
+        {
+          "name": "Watch video opens an accessible modal and locks the page",
+          "pass": true,
+          "detail": "{\"hidden\":false,\"htmlOpen\":true,\"mainInert\":true,\"focusInside\":true,\"activeLabel\":\"DIV\",\"dialogInViewport\":true}"
+        },
+        {
+          "name": "Reference video metadata loads in the modal",
+          "pass": true,
+          "detail": "{\"src\":\"http://127.0.0.1:4173/media/helix-reference.mp4\",\"readyState\":4,\"paused\":false,\"currentTime\":0.8,\"duration\":7.95,\"videoWidth\":720,\"videoHeight\":540,\"muted\":true,\"controls\":true}"
+        },
+        {
+          "name": "Reference video plays after pressing Watch video",
+          "pass": true,
+          "detail": "{\"src\":\"http://127.0.0.1:4173/media/helix-reference.mp4\",\"readyState\":4,\"paused\":false,\"currentTime\":0.8,\"duration\":7.95,\"videoWidth\":720,\"videoHeight\":540,\"muted\":true,\"controls\":true}"
+        },
+        {
+          "name": "Escape closes the video modal, pauses playback and returns focus",
+          "pass": true,
+          "detail": "{\"hidden\":true,\"htmlOpen\":false,\"mainInert\":false,\"videoPaused\":true,\"focusOnTrigger\":true}"
+        },
+        {
+          "name": "Close button dismisses the video modal",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Clicking the backdrop dismisses the video modal",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Report tab click shows Traits and hides Ancestry",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Relatives tab shows fictional sample matches only",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "ArrowRight wraps from Relatives to Ancestry",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "ArrowRight moves to the Traits panel",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "End key moves to the Relatives panel",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Home key returns to the Ancestry panel",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "ArrowLeft moves back to the Relatives panel",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Privacy preview starts with matching and download on, research off",
+          "pass": true,
+          "detail": "Preview settings: relative matching on · raw data download on · research use off."
+        },
+        {
+          "name": "Research switch updates the summary",
+          "pass": true,
+          "detail": "Preview settings: relative matching on · raw data download on · research use on."
+        },
+        {
+          "name": "Matching and download switches can be turned off",
+          "pass": true,
+          "detail": "Preview settings: relative matching off · raw data download off · research use on."
+        },
+        {
+          "name": "FAQ items open and close",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Invalid waitlist email is rejected accessibly",
+          "pass": true,
+          "detail": "{\"invalid\":\"true\",\"status\":\"Enter an email address like you@example.com. Nothing was sent.\",\"state\":\"error\"}"
+        },
+        {
+          "name": "Valid waitlist email gets an honest no-op confirmation",
+          "pass": true,
+          "detail": "{\"invalid\":null,\"status\":\"Preview only: nothing was sent and no email was stored.\",\"state\":\"success\",\"resources\":10}"
+        },
+        {
+          "name": "Waitlist submit makes no network requests",
+          "pass": true,
+          "detail": "requests 11 -> 11, resources 10 -> 10"
+        },
+        {
+          "name": "Menu starts closed with its toggle visible",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Menu overlay opens, locks the page and focuses the close control",
+          "pass": true,
+          "detail": "{\"hidden\":false,\"expanded\":\"true\",\"display\":\"flex\",\"opacity\":1,\"htmlOpen\":true,\"mainInert\":true,\"focusOnClose\":true,\"links\":[\"#report\",\"#privacy\",\"#kit\",\"#faq\",\"#waitlist\"]}"
+        },
+        {
+          "name": "Escape closes the menu and restores focus to its toggle",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Menu closes after choosing a link and navigates to that section",
+          "pass": true,
+          "detail": "{\"expanded\":\"false\",\"hidden\":true,\"htmlOpen\":false,\"hash\":\"#faq\",\"scrollY\":6201,\"faqTop\":63}"
+        },
+        {
+          "name": "No browser console errors",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "No uncaught page errors",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "No failed network requests",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "No third-party requests",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "No axe WCAG A/AA violations",
+          "pass": true,
+          "detail": ""
+        }
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "abortedMediaRequests": [
+        "GET http://127.0.0.1:4173/media/helix-reference.mp4"
+      ],
+      "externalRequests": []
+    }
+  ],
+  "reducedMotion": {
+    "checks": [
+      {
+        "name": "The single helix canvas draws a static frame under reduced motion",
+        "pass": true,
+        "detail": "{\"canvases\":[{\"variant\":\"scene\",\"motion\":\"reduced\",\"painted\":1200,\"signature\":3601199667}],\"frozenSignature\":{\"first\":3677275741,\"second\":3677275741}}"
+      },
+      {
+        "name": "Reveal content and all stage copy are visible immediately under reduced motion",
+        "pass": true,
+        "detail": "{\"reveals\":\"8/8\",\"stageCopy\":[{\"key\":\"hero\",\"opacity\":1,\"transform\":\"none\"},{\"key\":\"change\",\"opacity\":1,\"transform\":\"none\"},{\"key\":\"ancestry\",\"opacity\":1,\"transform\":\"none\"}]}"
+      },
+      {
+        "name": "Smooth scrolling is disabled under reduced motion",
+        "pass": true,
+        "detail": "{\"scrollBehavior\":\"auto\",\"htmlClasses\":\"js\"}"
+      },
+      {
+        "name": "No console or page errors under reduced motion",
+        "pass": true,
+        "detail": ""
+      }
+    ],
+    "state": {
+      "canvases": [
+        {
+          "variant": "scene",
+          "motion": "reduced",
+          "painted": 1200,
+          "signature": 3601199667
+        }
+      ],
+      "reveals": 8,
+      "hiddenReveals": 0,
+      "scrollBehavior": "auto",
+      "h1Opacity": 1,
+      "stageCopy": [
+        {
+          "key": "hero",
+          "opacity": 1,
+          "transform": "none"
+        },
+        {
+          "key": "change",
+          "opacity": 1,
+          "transform": "none"
+        },
+        {
+          "key": "ancestry",
+          "opacity": 1,
+          "transform": "none"
+        }
+      ],
+      "htmlClasses": "js"
+    }
+  },
+  "screenshotFiles": [
+    "desktop-1440x900-scroll-000.png",
+    "desktop-1440x900-scroll-013.png",
+    "desktop-1440x900-scroll-025.png",
+    "desktop-1440x900-scroll-038.png",
+    "desktop-1440x900-scroll-050.png",
+    "desktop-1440x900-scroll-056.png",
+    "desktop-1440x900-scroll-063.png",
+    "desktop-1440x900-scroll-075.png",
+    "desktop-1440x900-scroll-085.png",
+    "desktop-1440x900-scroll-093.png",
+    "desktop-1440x900-scroll-100.png",
+    "desktop-hero.png",
+    "desktop-full.png",
+    "desktop-ancestry.png",
+    "desktop-report.png",
+    "desktop-privacy.png",
+    "desktop-kit.png",
+    "desktop-faq.png",
+    "desktop-waitlist.png",
+    "desktop-footer.png",
+    "desktop-modal.png",
+    "desktop-report-relatives.png",
+    "desktop-privacy-toggled.png",
+    "desktop-waitlist.png",
+    "desktop-menu.png",
+    "mobile-390x844-scroll-000.png",
+    "mobile-390x844-scroll-013.png",
+    "mobile-390x844-scroll-025.png",
+    "mobile-390x844-scroll-038.png",
+    "mobile-390x844-scroll-050.png",
+    "mobile-390x844-scroll-056.png",
+    "mobile-390x844-scroll-063.png",
+    "mobile-390x844-scroll-075.png",
+    "mobile-390x844-scroll-085.png",
+    "mobile-390x844-scroll-093.png",
+    "mobile-390x844-scroll-100.png",
+    "mobile-hero.png",
+    "mobile-full.png",
+    "mobile-ancestry.png",
+    "mobile-report.png",
+    "mobile-privacy.png",
+    "mobile-kit.png",
+    "mobile-faq.png",
+    "mobile-waitlist.png",
+    "mobile-footer.png",
+    "mobile-modal.png",
+    "mobile-report-relatives.png",
+    "mobile-privacy-toggled.png",
+    "mobile-waitlist.png",
+    "mobile-menu.png",
+    "desktop-reduced-motion.png"
+  ],
+  "ok": true
+}
