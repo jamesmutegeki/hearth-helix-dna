@@ -39,7 +39,7 @@ export function stageMarkup(stageCopy: string): string {
       <div class="container ancestry__inner">
         <div class="ancestry__copy" data-stage-copy="ancestry">
           <h2 id="ancestry-title">What part of the<br />world do your<br />ancestors come from?</h2>
-          <p><span>What part of the world do your</span> <span>ancestors come from?</span></p>
+          <p><span>Trace your roots across regions and discover</span> <span>the people and places your DNA connects you to.</span></p>
           <a class="arrow-link arrow-link--light" href="#report">${chevron}Learn more</a>
         </div>
       </div>

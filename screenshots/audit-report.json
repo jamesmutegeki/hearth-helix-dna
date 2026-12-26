@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:53:48.915Z",
+  "generatedAt": "2026-12-26T06:04:44.377Z",
   "url": "http://127.0.0.1:4173/",
   "viewports": [
     {
@@ -53,13 +53,13 @@
           {
             "variant": "scene",
             "found": true,
-            "painted": 3271,
-            "cyan": 3011,
-            "gold": 110,
-            "signature": 1806332723,
+            "painted": 3265,
+            "cyan": 3010,
+            "gold": 114,
+            "signature": 4201821234,
             "mean": [
-              228,
-              448,
+              227,
+              447,
               731
             ],
             "cssWidth": 1440,
@@ -138,10 +138,10 @@
           "canvas": {
             "ready": "true",
             "motion": "animated",
-            "painted": 3177,
+            "painted": 3174,
             "cyan": 2912,
-            "gold": 111,
-            "signature": 3534518805
+            "gold": 106,
+            "signature": 2036428919
           },
           "copy": {
             "hero": {
@@ -181,10 +181,10 @@
           "canvas": {
             "ready": "true",
             "motion": "animated",
-            "painted": 3128,
-            "cyan": 2866,
-            "gold": 98,
-            "signature": 1789920033
+            "painted": 3129,
+            "cyan": 2854,
+            "gold": 97,
+            "signature": 2558618833
           },
           "copy": {
             "hero": {
@@ -224,10 +224,10 @@
           "canvas": {
             "ready": "true",
             "motion": "animated",
-            "painted": 3155,
-            "cyan": 2905,
-            "gold": 116,
-            "signature": 1748402057
+            "painted": 3150,
+            "cyan": 2911,
+            "gold": 114,
+            "signature": 502575515
           },
           "copy": {
             "hero": {
@@ -269,8 +269,8 @@
             "motion": "animated",
             "painted": 3549,
             "cyan": 3181,
-            "gold": 164,
-            "signature": 2950220284
+            "gold": 159,
+            "signature": 3124631489
           },
           "copy": {
             "hero": {
@@ -310,10 +310,10 @@
           "canvas": {
             "ready": "true",
             "motion": "animated",
-            "painted": 4344,
-            "cyan": 3983,
-            "gold": 185,
-            "signature": 4276475112
+            "painted": 4338,
+            "cyan": 3980,
+            "gold": 186,
+            "signature": 593016728
           },
           "copy": {
             "hero": {
@@ -353,10 +353,10 @@
           "canvas": {
             "ready": "true",
             "motion": "animated",
-            "painted": 4520,
-            "cyan": 4075,
-            "gold": 200,
-            "signature": 1602030361
+            "painted": 4513,
+            "cyan": 4074,
+            "gold": 204,
+            "signature": 1971368922
           },
           "copy": {
             "hero": {
@@ -396,10 +396,10 @@
           "canvas": {
             "ready": "true",
             "motion": "animated",
-            "painted": 4817,
-            "cyan": 4433,
-            "gold": 215,
-            "signature": 2216138415
+            "painted": 4829,
+            "cyan": 4457,
+            "gold": 218,
+            "signature": 4049403888
           },
           "copy": {
             "hero": {
@@ -440,9 +440,9 @@
             "ready": "true",
             "motion": "animated",
             "painted": 6547,
-            "cyan": 6001,
-            "gold": 276,
-            "signature": 1548632934
+            "cyan": 6012,
+            "gold": 270,
+            "signature": 2190654624
           },
           "copy": {
             "hero": {
@@ -482,10 +482,10 @@
           "canvas": {
             "ready": "true",
             "motion": "animated",
-            "painted": 7971,
-            "cyan": 7409,
-            "gold": 263,
-            "signature": 2338614737
+            "painted": 7969,
+            "cyan": 7414,
+            "gold": 265,
+            "signature": 1250762309
           },
           "copy": {
             "hero": {
@@ -525,10 +525,10 @@
           "canvas": {
             "ready": "true",
             "motion": "animated",
-            "painted": 8163,
-            "cyan": 7585,
-            "gold": 288,
-            "signature": 532762166
+            "painted": 8166,
+            "cyan": 7596,
+            "gold": 284,
+            "signature": 3980207557
           },
           "copy": {
             "hero": {
@@ -568,10 +568,10 @@
           "canvas": {
             "ready": "true",
             "motion": "animated",
-            "painted": 8309,
-            "cyan": 7745,
-            "gold": 295,
-            "signature": 2522332461
+            "painted": 8314,
+            "cyan": 7725,
+            "gold": 288,
+            "signature": 3280068045
           },
           "copy": {
             "hero": {
@@ -695,7 +695,7 @@
         {
           "name": "Helix scene canvas is sized, ready, animated and painted with cyan and gold",
           "pass": true,
-          "detail": "{\"variant\":\"scene\",\"found\":true,\"painted\":3271,\"cyan\":3011,\"gold\":110,\"signature\":1806332723,\"mean\":[228,448,731],\"cssWidth\":1440,\"cssHeight\":900,\"bitmapWidth\":1440,\"bitmapHeight\":900,\"motion\":\"animated\",\"ready\":\"true\",\"fallback\":\"\"}"
+          "detail": "{\"variant\":\"scene\",\"found\":true,\"painted\":3265,\"cyan\":3010,\"gold\":114,\"signature\":4201821234,\"mean\":[227,447,731],\"cssWidth\":1440,\"cssHeight\":900,\"bitmapWidth\":1440,\"bitmapHeight\":900,\"motion\":\"animated\",\"ready\":\"true\",\"fallback\":\"\"}"
         },
         {
           "name": "Watch video control is a labelled round play affordance",
@@ -755,12 +755,12 @@
         {
           "name": "One canvas is resampled across the whole stage and every frame is painted",
           "pass": true,
-          "detail": "[[0,3177,2912,111,3534518805],[0.13,3128,2866,98,1789920033],[0.25,3155,2905,116,1748402057],[0.38,3549,3181,164,2950220284],[0.5,4344,3983,185,4276475112],[0.56,4520,4075,200,1602030361],[0.63,4817,4433,215,2216138415],[0.75,6547,6001,276,1548632934],[0.85,7971,7409,263,2338614737],[0.93,8163,7585,288,532762166],[1,8309,7745,295,2522332461]]"
+          "detail": "[[0,3174,2912,106,2036428919],[0.13,3129,2854,97,2558618833],[0.25,3150,2911,114,502575515],[0.38,3549,3181,159,3124631489],[0.5,4338,3980,186,593016728],[0.56,4513,4074,204,1971368922],[0.63,4829,4457,218,4049403888],[0.75,6547,6012,270,2190654624],[0.85,7969,7414,265,1250762309],[0.93,8166,7596,284,3980207557],[1,8314,7725,288,3280068045]]"
         },
         {
           "name": "The helix visibly moves and zooms between 0%, 50% and 100%",
           "pass": true,
-          "detail": "[[3177,2912,111,3534518805],[4344,3983,185,4276475112],[8309,7745,295,2522332461]]"
+          "detail": "[[3174,2912,106,2036428919],[4338,3980,186,593016728],[8314,7725,288,3280068045]]"
         },
         {
           "name": "Copy cross-fades: hero at 0-25%, change at 50%, ancestry at 75-100%",
@@ -790,12 +790,12 @@
         {
           "name": "Reference video metadata loads in the modal",
           "pass": true,
-          "detail": "{\"src\":\"http://127.0.0.1:4173/media/helix-reference.mp4\",\"readyState\":4,\"paused\":false,\"currentTime\":0.63,\"duration\":7.95,\"videoWidth\":720,\"videoHeight\":540,\"muted\":true,\"controls\":true}"
+          "detail": "{\"src\":\"http://127.0.0.1:4173/media/helix-reference.mp4\",\"readyState\":4,\"paused\":false,\"currentTime\":0.59,\"duration\":7.95,\"videoWidth\":720,\"videoHeight\":540,\"muted\":true,\"controls\":true}"
         },
         {
           "name": "Reference video plays after pressing Watch video",
           "pass": true,
-          "detail": "{\"src\":\"http://127.0.0.1:4173/media/helix-reference.mp4\",\"readyState\":4,\"paused\":false,\"currentTime\":0.63,\"duration\":7.95,\"videoWidth\":720,\"videoHeight\":540,\"muted\":true,\"controls\":true}"
+          "detail": "{\"src\":\"http://127.0.0.1:4173/media/helix-reference.mp4\",\"readyState\":4,\"paused\":false,\"currentTime\":0.59,\"duration\":7.95,\"videoWidth\":720,\"videoHeight\":540,\"muted\":true,\"controls\":true}"
         },
         {
           "name": "Escape closes the video modal, pauses playback and returns focus",
@@ -989,14 +989,14 @@
           {
             "variant": "scene",
             "found": true,
-            "painted": 5825,
-            "cyan": 5296,
-            "gold": 228,
-            "signature": 2466937224,
+            "painted": 5826,
+            "cyan": 5275,
+            "gold": 227,
+            "signature": 3595674630,
             "mean": [
-              423,
+              424,
               795,
-              1292
+              1290
             ],
             "cssWidth": 390,
             "cssHeight": 844,
@@ -1074,10 +1074,10 @@
           "canvas": {
             "ready": "true",
             "motion": "animated",
-            "painted": 5894,
-            "cyan": 5337,
+            "painted": 5898,
+            "cyan": 5340,
             "gold": 238,
-            "signature": 3812500034
+            "signature": 711753655
           },
           "copy": {
             "hero": {
@@ -1099,7 +1099,7 @@
             "ancestry": {
               "opacity": 0,
               "transform": "matrix(1, 0, 0, 1, 20, 0)",
-              "top": 2242,
+              "top": 2218,
               "left": 44,
               "right": 386,
               "bottom": 2464
@@ -1117,10 +1117,10 @@
           "canvas": {
             "ready": "true",
             "motion": "animated",
-            "painted": 6520,
-            "cyan": 5909,
-            "gold": 291,
-            "signature": 99250563
+            "painted": 6530,
+            "cyan": 5902,
+            "gold": 290,
+            "signature": 3978566605
           },
           "copy": {
             "hero": {
@@ -1142,7 +1142,7 @@
             "ancestry": {
               "opacity": 0,
               "transform": "matrix(1, 0, 0, 1, 20, 0)",
-              "top": 2023,
+              "top": 1999,
               "left": 44,
               "right": 386,
               "bottom": 2245
@@ -1160,10 +1160,10 @@
           "canvas": {
             "ready": "true",
             "motion": "animated",
-            "painted": 7096,
-            "cyan": 6512,
-            "gold": 254,
-            "signature": 229205871
+            "painted": 7110,
+            "cyan": 6523,
+            "gold": 257,
+            "signature": 981098824
           },
           "copy": {
             "hero": {
@@ -1185,7 +1185,7 @@
             "ancestry": {
               "opacity": 0,
               "transform": "matrix(1, 0, 0, 1, 20, 0)",
-              "top": 1820,
+              "top": 1796,
               "left": 44,
               "right": 386,
               "bottom": 2042
@@ -1203,10 +1203,10 @@
           "canvas": {
             "ready": "true",
             "motion": "animated",
-            "painted": 8912,
-            "cyan": 8108,
-            "gold": 346,
-            "signature": 3650414782
+            "painted": 8930,
+            "cyan": 8107,
+            "gold": 344,
+            "signature": 1621167212
           },
           "copy": {
             "hero": {
@@ -1228,7 +1228,7 @@
             "ancestry": {
               "opacity": 0,
               "transform": "matrix(1, 0, 0, 1, 20, 0)",
-              "top": 1601,
+              "top": 1577,
               "left": 44,
               "right": 386,
               "bottom": 1823
@@ -1246,10 +1246,10 @@
           "canvas": {
             "ready": "true",
             "motion": "animated",
-            "painted": 9971,
-            "cyan": 8991,
-            "gold": 440,
-            "signature": 255678885
+            "painted": 9977,
+            "cyan": 9003,
+            "gold": 438,
+            "signature": 3103268562
           },
           "copy": {
             "hero": {
@@ -1271,7 +1271,7 @@
             "ancestry": {
               "opacity": 0,
               "transform": "matrix(1, 0, 0, 1, 20, 0)",
-              "top": 1398,
+              "top": 1374,
               "left": 44,
               "right": 386,
               "bottom": 1620
@@ -1289,10 +1289,10 @@
           "canvas": {
             "ready": "true",
             "motion": "animated",
-            "painted": 9362,
-            "cyan": 8528,
-            "gold": 372,
-            "signature": 3782884013
+            "painted": 9368,
+            "cyan": 8525,
+            "gold": 375,
+            "signature": 2646650323
           },
           "copy": {
             "hero": {
@@ -1314,7 +1314,7 @@
             "ancestry": {
               "opacity": 0,
               "transform": "matrix(1, 0, 0, 1, 20, 0)",
-              "top": 1297,
+              "top": 1273,
               "left": 44,
               "right": 386,
               "bottom": 1519
@@ -1332,10 +1332,10 @@
           "canvas": {
             "ready": "true",
             "motion": "animated",
-            "painted": 9200,
-            "cyan": 8381,
+            "painted": 9205,
+            "cyan": 8401,
             "gold": 331,
-            "signature": 3239167640
+            "signature": 3975300427
           },
           "copy": {
             "hero": {
@@ -1357,7 +1357,7 @@
             "ancestry": {
               "opacity": 0.172,
               "transform": "matrix(1, 0, 0, 1, 16.5657, 0)",
-              "top": 1179,
+              "top": 1155,
               "left": 41,
               "right": 383,
               "bottom": 1401
@@ -1375,10 +1375,10 @@
           "canvas": {
             "ready": "true",
             "motion": "animated",
-            "painted": 9239,
-            "cyan": 8428,
-            "gold": 297,
-            "signature": 637145821
+            "painted": 9224,
+            "cyan": 8449,
+            "gold": 299,
+            "signature": 1461210735
           },
           "copy": {
             "hero": {
@@ -1400,7 +1400,7 @@
             "ancestry": {
               "opacity": 0.993,
               "transform": "matrix(1, 0, 0, 1, 0.1318, 0)",
-              "top": 976,
+              "top": 952,
               "left": 24,
               "right": 366,
               "bottom": 1198
@@ -1418,10 +1418,10 @@
           "canvas": {
             "ready": "true",
             "motion": "animated",
-            "painted": 10137,
+            "painted": 10138,
             "cyan": 9626,
-            "gold": 161,
-            "signature": 1285330402
+            "gold": 164,
+            "signature": 1130764448
           },
           "copy": {
             "hero": {
@@ -1443,7 +1443,7 @@
             "ancestry": {
               "opacity": 1,
               "transform": "matrix(1, 0, 0, 1, 0, 0)",
-              "top": 807,
+              "top": 783,
               "left": 24,
               "right": 366,
               "bottom": 1029
@@ -1461,10 +1461,10 @@
           "canvas": {
             "ready": "true",
             "motion": "animated",
-            "painted": 10420,
-            "cyan": 9836,
-            "gold": 169,
-            "signature": 3482540497
+            "painted": 10426,
+            "cyan": 9828,
+            "gold": 175,
+            "signature": 1197026895
           },
           "copy": {
             "hero": {
@@ -1486,7 +1486,7 @@
             "ancestry": {
               "opacity": 1,
               "transform": "matrix(1, 0, 0, 1, 0, 0)",
-              "top": 672,
+              "top": 648,
               "left": 24,
               "right": 366,
               "bottom": 894
@@ -1504,10 +1504,10 @@
           "canvas": {
             "ready": "true",
             "motion": "animated",
-            "painted": 10689,
-            "cyan": 10208,
-            "gold": 111,
-            "signature": 3492530493
+            "painted": 10743,
+            "cyan": 10212,
+            "gold": 118,
+            "signature": 2911225153
           },
           "copy": {
             "hero": {
@@ -1529,7 +1529,7 @@
             "ancestry": {
               "opacity": 1,
               "transform": "matrix(1, 0, 0, 1, 0, 0)",
-              "top": 554,
+              "top": 530,
               "left": 24,
               "right": 366,
               "bottom": 776
@@ -1631,7 +1631,7 @@
         {
           "name": "Helix scene canvas is sized, ready, animated and painted with cyan and gold",
           "pass": true,
-          "detail": "{\"variant\":\"scene\",\"found\":true,\"painted\":5825,\"cyan\":5296,\"gold\":228,\"signature\":2466937224,\"mean\":[423,795,1292],\"cssWidth\":390,\"cssHeight\":844,\"bitmapWidth\":390,\"bitmapHeight\":844,\"motion\":\"animated\",\"ready\":\"true\",\"fallback\":\"\"}"
+          "detail": "{\"variant\":\"scene\",\"found\":true,\"painted\":5826,\"cyan\":5275,\"gold\":227,\"signature\":3595674630,\"mean\":[424,795,1290],\"cssWidth\":390,\"cssHeight\":844,\"bitmapWidth\":390,\"bitmapHeight\":844,\"motion\":\"animated\",\"ready\":\"true\",\"fallback\":\"\"}"
         },
         {
           "name": "Watch video control is a labelled round play affordance",
@@ -1691,12 +1691,12 @@
         {
           "name": "One canvas is resampled across the whole stage and every frame is painted",
           "pass": true,
-          "detail": "[[0,5894,5337,238,3812500034],[0.13,6520,5909,291,99250563],[0.25,7096,6512,254,229205871],[0.38,8912,8108,346,3650414782],[0.5,9971,8991,440,255678885],[0.56,9362,8528,372,3782884013],[0.63,9200,8381,331,3239167640],[0.75,9239,8428,297,637145821],[0.85,10137,9626,161,1285330402],[0.93,10420,9836,169,3482540497],[1,10689,10208,111,3492530493]]"
+          "detail": "[[0,5898,5340,238,711753655],[0.13,6530,5902,290,3978566605],[0.25,7110,6523,257,981098824],[0.38,8930,8107,344,1621167212],[0.5,9977,9003,438,3103268562],[0.56,9368,8525,375,2646650323],[0.63,9205,8401,331,3975300427],[0.75,9224,8449,299,1461210735],[0.85,10138,9626,164,1130764448],[0.93,10426,9828,175,1197026895],[1,10743,10212,118,2911225153]]"
         },
         {
           "name": "The helix visibly moves and zooms between 0%, 50% and 100%",
           "pass": true,
-          "detail": "[[5894,5337,238,3812500034],[9971,8991,440,255678885],[10689,10208,111,3492530493]]"
+          "detail": "[[5898,5340,238,711753655],[9977,9003,438,3103268562],[10743,10212,118,2911225153]]"
         },
         {
           "name": "Copy cross-fades: hero at 0-25%, change at 50%, ancestry at 75-100%",
@@ -1706,7 +1706,7 @@
         {
           "name": "Visible stage copy stays unclipped: inside the viewport at rest poses and never off-screen sideways",
           "pass": true,
-          "detail": "[[0,[[\"hero\",1,24,366,558,781],[\"change\",0,0,390,1074,1728],[\"ancestry\",0,44,386,2242,2464]]],[0.13,[[\"hero\",1,24,366,339,562],[\"change\",0,0,390,855,1509],[\"ancestry\",0,44,386,2023,2245]]],[0.25,[[\"hero\",1,24,366,136,359],[\"change\",0,0,390,652,1306],[\"ancestry\",0,44,386,1820,2042]]],[0.38,[[\"hero\",0,24,366,-139,84],[\"change\",0.962,0,390,395,1049],[\"ancestry\",0,44,386,1601,1823]]],[0.5,[[\"hero\",0,24,366,-342,-119],[\"change\",1,0,390,190,844],[\"ancestry\",0,44,386,1398,1620]]],[0.56,[[\"hero\",0,24,366,-443,-220],[\"change\",1,0,390,89,743],[\"ancestry\",0,44,386,1297,1519]]],[0.63,[[\"hero\",0,24,366,-561,-338],[\"change\",0.4,0,390,-55,599],[\"ancestry\",0.172,41,383,1179,1401]]],[0.75,[[\"hero\",0,24,366,-764,-541],[\"change\",0,0,390,-276,378],[\"ancestry\",0.993,24,366,976,1198]]],[0.85,[[\"hero\",0,24,366,-933,-710],[\"change\",0,0,390,-445,209],[\"ancestry\",1,24,366,807,1029]]],[0.93,[[\"hero\",0,24,366,-1068,-845],[\"change\",0,0,390,-580,74],[\"ancestry\",1,24,366,672,894]]],[1,[[\"hero\",0,24,366,-1186,-963],[\"change\",0,0,390,-698,-44],[\"ancestry\",1,24,366,554,776]]]]"
+          "detail": "[[0,[[\"hero\",1,24,366,558,781],[\"change\",0,0,390,1074,1728],[\"ancestry\",0,44,386,2218,2464]]],[0.13,[[\"hero\",1,24,366,339,562],[\"change\",0,0,390,855,1509],[\"ancestry\",0,44,386,1999,2245]]],[0.25,[[\"hero\",1,24,366,136,359],[\"change\",0,0,390,652,1306],[\"ancestry\",0,44,386,1796,2042]]],[0.38,[[\"hero\",0,24,366,-139,84],[\"change\",0.962,0,390,395,1049],[\"ancestry\",0,44,386,1577,1823]]],[0.5,[[\"hero\",0,24,366,-342,-119],[\"change\",1,0,390,190,844],[\"ancestry\",0,44,386,1374,1620]]],[0.56,[[\"hero\",0,24,366,-443,-220],[\"change\",1,0,390,89,743],[\"ancestry\",0,44,386,1273,1519]]],[0.63,[[\"hero\",0,24,366,-561,-338],[\"change\",0.4,0,390,-55,599],[\"ancestry\",0.172,41,383,1155,1401]]],[0.75,[[\"hero\",0,24,366,-764,-541],[\"change\",0,0,390,-276,378],[\"ancestry\",0.993,24,366,952,1198]]],[0.85,[[\"hero\",0,24,366,-933,-710],[\"change\",0,0,390,-445,209],[\"ancestry\",1,24,366,783,1029]]],[0.93,[[\"hero\",0,24,366,-1068,-845],[\"change\",0,0,390,-580,74],[\"ancestry\",1,24,366,648,894]]],[1,[[\"hero\",0,24,366,-1186,-963],[\"change\",0,0,390,-698,-44],[\"ancestry\",1,24,366,530,776]]]]"
         },
         {
           "name": "Order now scrolls to the kit section",
@@ -1726,12 +1726,12 @@
         {
           "name": "Reference video metadata loads in the modal",
           "pass": true,
-          "detail": "{\"src\":\"http://127.0.0.1:4173/media/helix-reference.mp4\",\"readyState\":4,\"paused\":false,\"currentTime\":0.82,\"duration\":7.95,\"videoWidth\":720,\"videoHeight\":540,\"muted\":true,\"controls\":true}"
+          "detail": "{\"src\":\"http://127.0.0.1:4173/media/helix-reference.mp4\",\"readyState\":4,\"paused\":false,\"currentTime\":0.81,\"duration\":7.95,\"videoWidth\":720,\"videoHeight\":540,\"muted\":true,\"controls\":true}"
         },
         {
           "name": "Reference video plays after pressing Watch video",
           "pass": true,
-          "detail": "{\"src\":\"http://127.0.0.1:4173/media/helix-reference.mp4\",\"readyState\":4,\"paused\":false,\"currentTime\":0.82,\"duration\":7.95,\"videoWidth\":720,\"videoHeight\":540,\"muted\":true,\"controls\":true}"
+          "detail": "{\"src\":\"http://127.0.0.1:4173/media/helix-reference.mp4\",\"readyState\":4,\"paused\":false,\"currentTime\":0.81,\"duration\":7.95,\"videoWidth\":720,\"videoHeight\":540,\"muted\":true,\"controls\":true}"
         },
         {
           "name": "Escape closes the video modal, pauses playback and returns focus",

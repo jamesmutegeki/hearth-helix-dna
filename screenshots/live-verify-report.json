@@ -1,6 +1,6 @@
 {
   "url": "https://hearth-helix-dna.vercel.app/",
-  "checkedAt": "2026-12-26T05:58:26.447Z",
+  "checkedAt": "2026-12-26T06:08:27.693Z",
   "ok": true,
   "boot": {
     "title": "Hearth & Helix | What your DNA says about you",
@@ -12,7 +12,7 @@
   },
   "assets": {
     "assets/index-B8nIPp7K.css": 200,
-    "assets/index-DX_sDuL9.js": 200
+    "assets/index-D7TWOXEU.js": 200
   },
   "wheelScroll": {
     "before": 0,
