@@ -1,0 +1,192 @@
+{
+  "url": "https://hearth-helix-dna.vercel.app/",
+  "checkedAt": "2026-12-26T05:58:26.447Z",
+  "ok": true,
+  "boot": {
+    "title": "Hearth & Helix | What your DNA says about you",
+    "canvasReady": "true",
+    "canvasCount": 1,
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "stageHeight": 2700
+  },
+  "assets": {
+    "assets/index-B8nIPp7K.css": 200,
+    "assets/index-DX_sDuL9.js": 200
+  },
+  "wheelScroll": {
+    "before": 0,
+    "after": 552,
+    "moved": true
+  },
+  "frames": [
+    {
+      "fraction": 0,
+      "progress": 0,
+      "scrollY": 0,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "copy": {
+        "hero": {
+          "opacity": 1,
+          "top": 570,
+          "left": 102,
+          "right": 374,
+          "bottom": 795
+        },
+        "change": {
+          "opacity": 0,
+          "top": 1561,
+          "left": 963,
+          "right": 1395,
+          "bottom": 1761
+        },
+        "ancestry": {
+          "opacity": 0,
+          "top": 2054,
+          "left": 1016,
+          "right": 1419,
+          "bottom": 2291
+        }
+      }
+    },
+    {
+      "fraction": 0.25,
+      "progress": 0.25,
+      "scrollY": 450,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "copy": {
+        "hero": {
+          "opacity": 1,
+          "top": 120,
+          "left": 102,
+          "right": 374,
+          "bottom": 345
+        },
+        "change": {
+          "opacity": 0,
+          "top": 1111,
+          "left": 963,
+          "right": 1395,
+          "bottom": 1311
+        },
+        "ancestry": {
+          "opacity": 0,
+          "top": 1604,
+          "left": 1016,
+          "right": 1419,
+          "bottom": 1841
+        }
+      }
+    },
+    {
+      "fraction": 0.5,
+      "progress": 0.5,
+      "scrollY": 900,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "copy": {
+        "hero": {
+          "opacity": 0,
+          "top": -386,
+          "left": 102,
+          "right": 374,
+          "bottom": -161
+        },
+        "change": {
+          "opacity": 1,
+          "top": 621,
+          "left": 963,
+          "right": 1395,
+          "bottom": 821
+        },
+        "ancestry": {
+          "opacity": 0,
+          "top": 1154,
+          "left": 1016,
+          "right": 1419,
+          "bottom": 1391
+        }
+      }
+    },
+    {
+      "fraction": 0.75,
+      "progress": 0.75,
+      "scrollY": 1350,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "copy": {
+        "hero": {
+          "opacity": 0,
+          "top": -836,
+          "left": 102,
+          "right": 374,
+          "bottom": -611
+        },
+        "change": {
+          "opacity": 0,
+          "top": 127,
+          "left": 963,
+          "right": 1395,
+          "bottom": 327
+        },
+        "ancestry": {
+          "opacity": 0.993,
+          "top": 704,
+          "left": 952,
+          "right": 1355,
+          "bottom": 941
+        }
+      }
+    },
+    {
+      "fraction": 1,
+      "progress": 1,
+      "scrollY": 1800,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "copy": {
+        "hero": {
+          "opacity": 0,
+          "top": -1286,
+          "left": 102,
+          "right": 374,
+          "bottom": -1061
+        },
+        "change": {
+          "opacity": 0,
+          "top": -323,
+          "left": 963,
+          "right": 1395,
+          "bottom": -123
+        },
+        "ancestry": {
+          "opacity": 1,
+          "top": 254,
+          "left": 952,
+          "right": 1355,
+          "bottom": 491
+        }
+      }
+    }
+  ],
+  "checks": {
+    "canvasReady": true,
+    "wheelScrolled": true,
+    "scrollMapsToStage": true,
+    "copyInPlace": true,
+    "noHorizontalOverflow": true,
+    "noConsoleErrors": true,
+    "noPageErrors": true,
+    "noFailedRequests": true,
+    "noThirdPartyRequests": true
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "abortedMediaRequests": [
+    "GET https://hearth-helix-dna.vercel.app/media/helix-reference.mp4"
+  ],
+  "thirdParty": []
+}

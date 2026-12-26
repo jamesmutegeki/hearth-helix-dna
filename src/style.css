@@ -2117,7 +2117,7 @@ html.lenis.lenis-stopped {
 
 body {
   background:
-    radial-gradient(130% 92% at 50% 6%, #072a52 0%, #051c39 34%, #020c1b 78%) fixed;
+    radial-gradient(130% 92% at 50% 6%, #072a52 0%, #020c1b 34%, #051c39 76%) fixed;
   background-color: var(--bg);
 }
 
@@ -2172,6 +2172,19 @@ main,
 .change,
 .ancestry {
   background: transparent;
+}
+
+/*
+ * Every section-scoped shade is masked to zero at the top and bottom edges.
+ * Without this the opaque edge of each overlay cuts a hard horizontal line
+ * across the viewport as the next section scrolls in. With the fade, only the
+ * fixed stage (gradient + canvas + veil) ever meets the viewport edges.
+ */
+.hero__vignette,
+.change__shade,
+.ancestry__shade {
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 88%, transparent 100%);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 88%, transparent 100%);
 }
 
 .hero__vignette {
